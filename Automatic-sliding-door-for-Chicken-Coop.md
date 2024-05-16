@@ -1,4 +1,5 @@
-# Software to control an automatic sliding door for my Chicken Coop
+# What is this?
+An embedded software to control an automatic sliding door for my Chicken Coop
 
 ## System description
 - the door is sliding up/down, motorized with a DC motor saved from the bin (Ref: Somfy ref. Sonesse 28??? RollUp28??? RollUp24??? RTS 24V ???W). 
@@ -20,6 +21,7 @@ The MCU is in charge of getting the light luminosity by an ADC reading of the ph
 - regulator buck, boost, photodiode, some passive components, wire, connector: less than 10€
 - plastic box: 1€
 - 3D part: free or few € if you have access to a 3D printer
+
 Total < 50€
 
 ## Software tools:
