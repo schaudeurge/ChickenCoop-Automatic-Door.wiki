@@ -22,4 +22,8 @@ The MCU is in charge of getting the light luminosity by an ADC reading of the ph
 - 3D part: free or few € if you have access to a 3D printer
 Total < 50€
 
+## Software tools:
+- IDE: Microchip MplabX v6.20
+- compiler: Microchip XC8 v2.46(free edition)
+
 @todo: add PHOTOS + thing 
